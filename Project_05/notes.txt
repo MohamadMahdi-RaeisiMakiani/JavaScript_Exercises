@@ -6,8 +6,8 @@
     - vs code extention > Prettier - Code formatter
     - vs code extention > ESLint
     - vs code extention > Live Server
-    - vs code extention > Material Icon Theme (Optional)
-    - vs code extention > One Dark Pro (Optional)
+    - vs code extention > Material Icon Theme (Optional - Icons)
+    - vs code extention > One Dark Pro (Optional - Theme)
 
 2) Use MDN Web Docs as your web reference (HTML - CSS - Javascript)
     - URL > https://developer.mozilla.org/en-US/docs/Web/JavaScript
