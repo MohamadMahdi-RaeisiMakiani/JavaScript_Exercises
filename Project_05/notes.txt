@@ -1,0 +1,78 @@
+1) Install and Run Node.js and other tools
+    - Node.js, URL > https://nodejs.org/en
+    - npm init (Root directory terminal)
+    - npm install (Root directory terminal)
+    - Visual Studio Code, URL > https://code.visualstudio.com/
+    - vs code extention > Prettier - Code formatter
+    - vs code extention > ESLint
+    - vs code extention > Live Server
+    - vs code extention > Material Icon Theme (Optional)
+    - vs code extention > One Dark Pro (Optional)
+
+2) Use MDN Web Docs as your web reference (HTML - CSS - Javascript)
+    - URL > https://developer.mozilla.org/en-US/docs/Web/JavaScript
+
+3)Template Literals
+    - var a = `some string ${some_variable}`
+
+4)Javascript Comments
+    - Single Line //
+    - Multi Line /* */
+
+5)Signs
+    - Colon :
+    - Semi-colon ;
+    - Backtick `
+    - Single quote '
+    - Double quote "
+    - Dollar sign $
+    - Hyphen - (Next to 0 key and before = key)
+    - En Dash – (Usually used to indicate a range like 2020–2025)
+    - Em Dash — (Creating a pause or providing an explanation within a sentence)
+    - Slash or Forward slash /
+    - Back slash \
+    - Curly brackets {} (braces)
+    - Parenthesis ()
+    - Square brackets []
+    - Percent %
+    - Tilde ~
+    - Underscore _
+    - Ampersand & (and sign)
+    - Asterisk *
+    - At sign @
+    - Caret ^
+    - Comma ,
+    - Period . (dot or full stop)
+    - Equal sign =
+    - Exclamation point !
+    - Number sign # (hashtag)
+    - Greater-than >
+    - Less-than <
+    - Pipe-sign |
+    - Plus-sign +
+    - Division sign ÷
+    - Question mark ?
+    - Paragraph mark ¶
+    - Plus or minus ±
+    - Numero sign №
+    - Upside-down exclamation point ¡
+    - Upside-down question mark ¿
+    - French quotation marks «»
+    - Copyleft sign 🄯
+    - Copyright sign ©
+    - Registered trademark ®
+    - Sound recording copyright ℗
+    - Trademark symbol ™
+    - Service mark ℠
+
+6) Styling Page
+    - By external css file as the main style sheet (centeral style sheet)
+    - By style tag as the modifier of specific elements in the single page
+
+7) Default behavior of the web browsers
+    - In the past, we used to place the `script` tag before the closing `body` tag; however, doing so is no longer considered standard and best practice.
+    - Running line by line the HTML document till arrived at script tag then stop HTML rendering and start Javascript downloading then Javascript rendering, for the end continued the HTML rendering.
+    - Levels are > 7-1)HTML Parsing 7-2)JS Download 7-3)JS Execution
+    - We use the `async` keyword to allow HTML rendering and JavaScript downloading to proceed concurrently in the browser. Once the JavaScript has been downloaded, HTML rendering is paused while the JavaScript is executed, after which HTML rendering resumes.
+    - By using the `defer` keyword, HTML rendering occurs concurrently with the downloading and execution of JavaScript.
+    - Then we can use (async) or (defer) as an atribute for the script tag.
